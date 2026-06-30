@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "itcs-engine"
+version = "0.1.0"
+description = "Inference Time Compute Scaling Engine — Self-Consistency, Best-of-N, Beam Search, and MCTS on top of HuggingFace Transformers."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.0",
+    "transformers>=4.40",
+    "rich>=13.0",
+]
